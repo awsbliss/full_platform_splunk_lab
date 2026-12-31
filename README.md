@@ -1,0 +1,1 @@
+# full_platform_splunk_lab
